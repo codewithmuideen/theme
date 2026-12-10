@@ -1,0 +1,14 @@
+.welcome-card {
+  max-width: 340px;
+  padding: 24px;
+  margin: 15px 0;
+  background: #eaf3ff;
+  border-left: 5px solid #2878ff;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.welcome-card h1 {
+  margin-top: 0;
+  color: #123b70;
+}
